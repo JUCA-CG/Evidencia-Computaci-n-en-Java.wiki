@@ -11,7 +11,7 @@ El programa fue desarrollado en lenguaje Java, en conjunto a librerías Json con
 Además, a estos requerimientos mínimos solicitados, el programa trabaja con Json, en donde se almacenan los datos en archivos Json, que pueden ser utilizados después, en el mismo programa, para validaciones o revisiones.
 El archivo Json puede abrirse como archivo "txt", sin embargo, el realizarlo bajo este formato, permite trabajar con la información de manera más sencilla, o en otros IDES, o aplicaciones, donde se requiera el archivo.
 
-En el caso de este proyecto se trabajó con 5 clases que explicare en el documento de "Descripción de clases", las cuales además de la clase Main son:
+En el caso de este proyecto se trabajó con 5 clases que explicare en la página de "Proyecto", las cuales además de la clase Main son:
 * Persona
 * cita
 * Paciente
