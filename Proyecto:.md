@@ -1,4 +1,6 @@
 # *Diagrama de flujo, clases incluidas, su propósito, métodos y variables.*
+## Diagrama de flujo
+****https://drive.google.com/file/d/1fs9xFe6e2YxApBHPYFhTtQQPVLvgUGvC/view?usp=sharing****
 ## * **Clase Main(Principal)**
 ### Descripción y propósito
 Clase principal en donde inicia el programa y en donde se llaman los métodos los cuales contienen lo necesario para que el código funcione, en esta ocasión trabaja directamente con el menú de usuario, la creación de archivos Json y la validación de usuario.
@@ -6,6 +8,18 @@ Su propósito es el que la aplicación lleve un orden especifico, además de que
 ### Descripción de sus métodos y variables
 Esta clase principal cuenta con su desarrollo principal en el cual se trabaja principalmente con las variables que permiten la creación de los archivos Json, así como con las variables de usuario y contraseña las cuales funcionan como credenciales y que permiten al programa comparar lo que ingrese el usuario, con lo que ya existe en el archivo Json para validar que el usuario cuente con las credenciales adecuadas.
 Además cuenta con el método de "menu", el cual trabaja con las variables de los archivo Json, así como dos variables de opciones "opciones" y "opcion2" las cuales corresponden a un menú y submenú respectivamente, en donde a través de distintos if, ciclos y try, catch, se obtiene un menú que el usuario puede utilizar la cantidad de veces que desee.
+* user: Variable tipo String en donde se almacena el usuario ingresado por el usuario.
+* Contrasena: Variable tipo String en donde se almacena la contraseña ingresada por el usuario.
+* opciones: variable tipo String en donde se almacena la opción ingresada por el usuario en el menú principal.
+* opcion2: variable tipo String en donde se almacena la opción ingresada por el usuario en el menú secundario.
+* String ARCHIVO : variable en donde se almacena el nombre del archivo para pacientes Json.
+* String ARCHIVOM : variable en donde se almacena el nombre del archivo para médicos Json.
+* String ARCHIVOC : variable en donde se almacena el nombre del archivo para citas Json.
+* String ARCHIVOU : variable en donde se almacena el nombre del archivo para usuarios Json.
+
+**Métodos**
+* Principal(): en esta parte, se da la bienvenida al sistema, además de iniciar con los archivos Json, así como la solicitud y validación de las credenciales del usuario.
+* Método menu(): método en donde se desarrolla un menú para que el usuario pueda interactuar.
 
 ## * **Clase cita**
 ### Descripción y propósito
