@@ -1,5 +1,5 @@
 
-**** Explicación de la evidencia final de la materia computación en Java 2021****
+# *Explicación de la evidencia final de la materia computación en Java 2021*
 
 En este proyecto se trabajó con el desarrollo de un programa que simula un sistema de administración de citas para un consultorio médico en el cual permite:
 
